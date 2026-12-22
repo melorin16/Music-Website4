@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>آموزش مقدماتی پیانو</title>
+    <link rel="stylesheet" href="./style.css">
+      
+</head>
+
+<body>
+
+    <div class="lesson">
+
+        <h1>آموزش مقدماتی پیانو🎹</h1>
+
+        <h2>درس اول: آشنایی با نت‌ها</h2>
+
+        <p>
+            پیانو از کلیدهای سفید و سیاه تشکیل شده است.
+            هر کلید یک صدای مشخص دارد.
+        </p>
+
+        <p>برای شنیدن صدای نت‌ها روی کلیدها کلیک کن:</p>
+
+        <div class="keys">
+
+        <button onclick="playNote('do.')">دو</button>
+        <button onclick="playNote('re')">ر</button>
+        <button onclick="playNote('mi')">می</button>
+        <button onclick="playNote('fa')">فا</button>
+        <button onclick="playNote('sol')">سل</button>
+
+        </div>
+        
+     <audio id="do" src="note_do.wav"></audio>
+     <audio id="re" src="note_re.wav"></audio>
+     <audio id="mi" src="note_mi.wav"></audio>
+     <audio id="fa" src="note_fa.wav"></audio>
+     <audio id="sol" src="note_sol.wav"></audio>
+            
+        
+
+
+    <script>
+     function playNote(note) {
+      const sound = document.getElementById(note);
+      sound.currentTime = 0;
+      sound.play();
+     }
+    </script>
+    
+        <h3>نت‌های درس اول</h3>
+
+        <p>دو - ر - می - فا - سل</p>
+
+        <p>
+            تمرین: روی هر کلید کلیک کن و به صدای آن گوش بده.
+            سعی کن نام نت‌ها را به خاطر بسپاری.
+        </p>
+        <a href="music.html" class="back-home"> 🎵 بازگشت به صفحه اصلی 🎶</a>
+    </div>
+    <div class="floating-notes">
+            <span>♫</span>
+            <span>♪</span>
+             <span>♬</span>
+            <span>🎸</span>
+             <span>🎻</span>
+              <span>🎹</span>
+            <span>♪</span>
+            <span>♫</span>
+         </div>
+</html>

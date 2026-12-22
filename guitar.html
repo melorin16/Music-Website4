@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آموزش گیتار</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <section class="lesson">
+
+        <h1>🎸 آموزش مقدماتی گیتار</h1>
+
+        <p>
+            گیتار یک ساز زهی است که با زخمه زدن به سیم‌های آن
+            می‌توان نت‌ها و آهنگ‌های مختلفی نواخت.
+        </p>
+
+        <h2>نت‌های گیتار</h2>
+
+        <p>برای شنیدن صدای هر نت روی دکمه آن کلیک کن.</p>
+
+        <div class="keys">
+        <button class="key" onclick="playString('E2')">می بم</button>
+         <button class="key" onclick="playString('A2')">لا</button>
+         <button class="key" onclick="playString('D3')">ر</button>
+         <button class="key" onclick="playString('G3')">سل</button>
+         <button class="key" onclick="playString('B3')">سی</button>
+        <button class="key" onclick="playString('E4')">می زیر</button>
+        </div>
+
+            <audio id="E2" src="guitar_mi_bam.wav"></audio>
+            <audio id="A2" src="guitar_la.wav"></audio>
+            <audio id="D3" src="guitar_re.wav"></audio>
+            <audio id="G3" src="guitar_sol.wav"></audio>
+            <audio id="B3" src="guitar_si.wav"></audio>
+            <audio id="E4" src="guitar_mi_zir.wav"></audio>
+
+          <script>
+            function playString(note) {
+            const sound = document.getElementById(note);
+            sound.currentTime = 0;
+            sound.play();
+            }
+            </script>
+
+    <h3>آشنایی با گیتار</h3>
+
+        <p>
+            گیتار معمولاً شش سیم دارد. هر سیم صدای متفاوتی تولید
+            می‌کند و با ترکیب نت‌ها می‌توان ملودی‌های زیبا نواخت.
+        </p>
+
+        <a href="music.html" class="back-home">
+            🎵 بازگشت به صفحه اصلی
+        </a>
+
+    </section>
+    <div class="floating-notes">
+            <span>♫</span>
+            <span>♪</span>
+             <span>♬</span>
+            <span>🎸</span>
+             <span>🎻</span>
+              <span>🎹</span>
+            <span>♪</span>
+            <span>♫</span>
+         </div>
+</body>
+</html>

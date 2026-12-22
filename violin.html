@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آموزش ویولن</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <section class="lesson">
+
+        <h1>🎻 آموزش مقدماتی ویولن</h1>
+
+        <p>
+            ویولن سازی کلاسیک و زیباست که با حرکت آرشه روی
+            سیم‌ها صدایی آرام و دلنشین تولید می‌کند.
+        </p>
+
+        <h2>نت‌های ویولن</h2>
+
+        <p>برای شنیدن هر نت روی دکمه آن کلیک کن.</p>
+        <div class="keys">
+      <button class="key" onclick="playNote('do')">دو</button>
+      <button class="key" onclick="playNote('re')">ر</button>
+      <button class="key" onclick="playNote('mi')">می</button>
+      <button class="key" onclick="playNote('fa')">فا</button>
+      <button class="key" onclick="playNote('sol')">سل</button>
+      <button class="key" onclick="playNote('la')">لا</button>
+      <button class="key" onclick="playNote('si')">سی</button>
+        </div>
+
+       <audio id="do" src=" violin_do.mp3 "></audio>
+        <audio id="re" src=" violin_re.mp3 "></audio>
+        <audio id="mi" src="violin_mi.mp3"></audio>
+        <audio id="fa" src="violin_fa.mp3"></audio>
+        <audio id="sol" src="violin_sol.mp3"></audio>
+        <audio id="la" src="violin_la.mp3"></audio>
+        <audio id="si" src="violin_si.mp3"></audio>
+
+        <script>
+     function playNote(note) {
+      const sound = document.getElementById(note);
+      sound.currentTime = 0;
+      sound.play();
+     }
+        </script>
+
+        <h3>درباره ویولن</h3>
+
+        <p>
+            ویولن چهار سیم دارد و یکی از سازهای مهم موسیقی
+            کلاسیک است. نوازنده با استفاده از آرشه و انگشتان
+            خود نت‌های مختلفی را اجرا می‌کند.
+        </p>
+
+        <a href="music.html" class="back-home">
+            🎵 بازگشت به صفحه اصلی
+        </a> 
+        <div class="floating-notes">
+            <span>♫</span>
+            <span>♪</span>
+             <span>♬</span>
+            <span>🎸</span>
+             <span>🎻</span>
+              <span>🎹</span>
+            <span>♪</span>
+            <span>♫</span>
+         </div>
+</body>
+</html>
